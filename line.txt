@@ -1,0 +1,1 @@
+Now that you rebased and fixed all 47 variable names I flagged, the diff is finally readable enough to see it duplicates a pull request I just merged.
